@@ -1,0 +1,5 @@
+# Intermediate render directories
+ytp_audhd_work/
+ytp_output/
+__pycache__/
+*.pyc
